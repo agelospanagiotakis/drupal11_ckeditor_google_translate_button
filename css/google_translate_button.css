@@ -1,0 +1,21 @@
+.google-translate-button {
+  background-color: #e8f0fe;
+  border-left: 4px solid #4285f4;
+  padding: 12px 16px;
+  margin: 8px 0;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.google-translate-button[data-translated="true"] {
+  background-color: #e6f4ea;
+  border-left-color: #34a853;
+}
+
+.google-translate-description {
+  min-height: 1.5em;
+}
+
+.google-translate-description p {
+  margin: 0;
+}

@@ -1,0 +1,13 @@
+epragma_google_translate_button:
+  js:
+    js/build/googleTranslateButton.js: { preprocess: false, minified: true }
+  dependencies:
+    - core/ckeditor5
+  css:
+    theme:
+      css/google_translate_button.css: {}
+
+admin.epragma_google_translate_button:
+  css:
+    theme:
+      css/google_translate_button.admin.css: {}

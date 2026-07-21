@@ -1,0 +1,13 @@
+epragma_google_translate_button_googletranslatebutton:
+  ckeditor5:
+    plugins:
+      - googleTranslateButton.GoogleTranslateButton
+  drupal:
+    label: Google Translate
+    library: epragma_google_translate_button/epragma_google_translate_button
+    admin_library: epragma_google_translate_button/admin.epragma_google_translate_button
+    toolbar_items:
+      googleTranslateButton:
+        label: Google Translate
+    elements:
+      - <span class="google-translate-button">

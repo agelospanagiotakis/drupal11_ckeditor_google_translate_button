@@ -1,0 +1,11 @@
+name: 'ePragma Google Translate Button'
+type: module
+description: Adds a Google Translate button to CKEditor 5.
+core_version_requirement: ^11
+package: Custom
+project: 'Google Translate Button'
+version: VERSION
+author: 'Angelos Panagiotakis'
+homepage: 'https://www.e-pragma.gr'
+dependencies:
+  - ckeditor5:ckeditor5

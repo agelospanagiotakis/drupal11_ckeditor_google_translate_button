@@ -1,0 +1,13 @@
+/**
+ * @file
+ * Admin CSS for Google Translate Button CKEditor 5 plugin.
+ *
+ * Provides the icon for the toolbar button on the text format admin page.
+ */
+
+.ckeditor5-toolbar-button-googleTranslateButton {
+  background-image: url(../js/ckeditor5_plugins/googleTranslateButton/icons/google-translate.svg);
+  background-size: 16px 16px;
+  background-repeat: no-repeat;
+  background-position: center;
+}
